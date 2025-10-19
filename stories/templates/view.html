@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ story.title }}</h2>
+<p><b>작가 스타일:</b> {{ story.author_persona }}</p>
+<p><b>주인공:</b> {{ story.hero }}</p>
+<p><b>배경:</b> {{ story.setting }}</p>
+<p><b>교훈:</b> {{ story.moral }}</p>
+<hr>
+<pre>{{ story.content }}</pre>
+<a href="/">← 메인으로</a>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>나만의 AI 동화책</h2>
+<a href="/create/" class="btn">새 동화 만들기</a>
+<ul>
+{% for story in stories %}
+<li><a href="/view/{{story.id}}/">📖 {{story.title}}</a></li>
+{% endfor %}
+</ul>
+{% endblock %}

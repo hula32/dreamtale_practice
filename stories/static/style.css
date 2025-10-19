@@ -1,0 +1,7 @@
+body { font-family: 'Pretendard', sans-serif; background: #fdfcf9; color: #222; margin: 30px; }
+input, select, button { margin: 5px 0; padding: 8px; border: 1px solid #ccc; border-radius: 6px; }
+button { background: #7DAFFF; color: white; border: none; cursor: pointer; }
+a { color: #7DAFFF; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2 { color: #333; }
+.btn { display: inline-block; margin: 10px 0; padding: 8px 12px; background: #7DAFFF; color: white; border-radius: 6px; }

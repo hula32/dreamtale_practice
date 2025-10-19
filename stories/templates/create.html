@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>AI 동화 만들기</h2>
+<form method="POST">
+    {% csrf_token %}
+    <input name="title" placeholder="동화 제목" required><br>
+    <input name="hero" placeholder="주인공" required><br>
+    <input name="setting" placeholder="배경 (예: 숲속, 바다 등)" required><br>
+    <input name="moral" placeholder="교훈 (예: 용기, 사랑 등)" required><br>
+    <input name="author_persona" placeholder="작가 스타일" required><br>
+    <input name="tone" placeholder="말투 (예: 밝게, 감동적으로)" required><br>
+    <select name="language">
+        <option value="ko">한국어</option>
+        <option value="en">English</option>
+    </select>
+    <input type="number" name="length" min="3" max="7" value="5">
+    <button type="submit">AI로 생성하기</button>
+</form>
+{% endblock %}
